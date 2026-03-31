@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+	font-family:'Roboto', serif;
+	font-size:18px;
+}
+
+h2, h3 {
+	font-family:'Playwrite IE', cursive;
+	font-weight: bold;
+	font-size:18px;
+}
+
+h1 {
+	font-family: 'Playwrite IE', cursive;
+	font-weight:bold;
+	font-size:40px;
+}
+
+a {
+	text-decoration: none;
+}
